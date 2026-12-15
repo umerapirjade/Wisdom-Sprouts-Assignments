@@ -4,12 +4,23 @@ S*{
     box-sizing:border;
     
 }
+#Ingredient_story
+{
+ height:700 px;
+}
+.INGREDIENT_STORY h1{
+    text_align:center;
+    margin-bottom: 20px;
+}
 .INGREDIENT_STORY {
     background-image: url("./assets/waves.jpeg");
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;
     min-height: 500px;
+}
+.INGREDIENT_STORY_IMAGE{
+    height:200 px;
 }
 .rowImgStory{
    text-align: center;
@@ -21,10 +32,14 @@ S*{
     display:inline-block;
     margin-right:20px;
 }
-.col:hover{
-    width:30px;   
+.col{
+    
+    width:200px;
+    display:inline-block;
+    margin-right:20px;
+
 }
-.col:hover i{
-   font-size: 15px;
+.col p{
+    line-height: 1.5;
 
 }
