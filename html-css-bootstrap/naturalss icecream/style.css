@@ -4,6 +4,13 @@ S*{
     box-sizing:border;
     
 }
+.firstHeader{
+background-color: green;
+color: white;
+padding:10px;
+text-align:center;
+
+}
 .greenBTN{
     background-color: rgb(15, 117, 15);
     color:rgb(226,226,226);
@@ -14,6 +21,9 @@ S*{
 nav{
     background-color: gray;
     height:60px;
+    width:100%;
+    position:sticky;
+    top:0;
 
 }
 div.navbar{
@@ -57,6 +67,7 @@ header img{
     /* background-color: gray; */
     text-align: center;
     margin-bottom:5px;
+    position:relative;
 
 }
 .card.img{
@@ -68,16 +79,51 @@ header img{
     text-align:center;
     padding:10px;
 }
+.eyeIcon{
+     color:rgb(13, 179, 13);
+    background-color:white;
+    width:30px;
+    height:30px;
+    border-radius: 50%;
+    font-size: 30px;
+    position:absolute;
+    top:20px;
+    right:20px;
+    display: none;
+
+}
+.eyeIcon{
+    padding-top:5px;
+    padding-left:3px;
+}
+.quickView{
+    position: absolute;
+    display:none;
+    z-index:5;
+    width:
+}
+.card::hover.eyeIcon{
+    display: block;
+}
+.eyeIcon:hover .quickView{
+    display: block;
+}
+.imaggess:hover img{
+    transform:scale(1.2,1.2);
+}
+
 .imaggess{
     width:60%;
     margin:10px auto;
     height:300px;
-}
+   
 .imaggess img{
     width:500;
     height:100%;
     object-fit: cover;
     object-position: center;
+     transition: transform;
+}
 }
 #Ingredient_story
 {
@@ -119,7 +165,26 @@ header img{
     line-height: 1.5;
 
 }
+.whatsApp{
+    color:rgb(13, 179, 13);
+    background-color:white;
+    width:50px;
+    height:50px;
+    border-radius: 50%;
+    font-size: 30px;
+    position:fixed;
+    right:30px;
+    bottom:30px;
 
+}
+.whatsApp:hover{
+    border:1px solid green
+
+}
+.whatsApp{
+    padding-top:10px;
+    padding-left:10px;
+}
 @media screen and (min-width:450px) and (max-width:900px){
 body
 {
